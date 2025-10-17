@@ -81,30 +81,6 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Middle Section (Links + Contact) */}
-      {/* <div className="max-w-[90rem] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-12 border-t border-orange-500">
-        <div>
-          <h4 className="uppercase text-purple text-sm">Get In Touch</h4>
-          <ul className="mt-4 space-y-2 text-sm text-gray-300">
-            <li>
-              Headquarters - USA <br />
-              <a
-                href="https://goo.gl/maps/example"
-                target="_blank"
-                rel="noreferrer"
-              >
-                1300 SW 6th Ave, Portland OR 97201
-              </a>
-            </li>
-            <li>
-              <a href="tel:+91 99805 11980">+91 99805 11980</a>
-            </li>
-            <li>
-              <a href="mailto:hello@unigst.com">hello@unigst.com</a>
-            </li>
-          </ul>
-        </div>
-      </div> */}
       <div className="max-w-[90rem] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-12 border-t border-orange-500">
         {/* Social Section */}
         <div>
@@ -118,22 +94,7 @@ const Footer = () => {
             >
               <FaLinkedinIn size={18} />
             </a>
-            {/* <a
-              href="https://www.facebook.com/unigst"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-[rgb(209,244,112)] transition"
-            >
-              <FaFacebookF size={18} />
-            </a>
-            <a
-              href="https://twitter.com/unigst"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-[rgb(209,244,112)] transition"
-            >
-              <FaTwitter size={18} />
-            </a> */}
+
             <a
               href="https://www.instagram.com/unigstindia"
               target="_blank"
@@ -142,14 +103,6 @@ const Footer = () => {
             >
               <FaInstagram size={18} />
             </a>
-            {/* <a
-              href="https://www.youtube.com/@unigst"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-[rgb(209,244,112)] transition"
-            >
-              <FaYoutube size={18} />
-            </a> */}
           </div>
         </div>
 
@@ -159,11 +112,7 @@ const Footer = () => {
           <ul className="mt-4 space-y-2 text-sm text-gray-300">
             <li>
               Headquarters - India <br />
-              <a
-                href=""
-                target="_blank"
-                rel="noreferrer"
-              >
+              <a href="" target="_blank" rel="noreferrer">
                 62/63 Church Street, Karnataka, 560001
               </a>
             </li>
