@@ -21,6 +21,8 @@ const AboutUs = () => {
     <section className="bg-[#41001f] w-full">
         <AboutSection data={aboutUsAboutSectionData}/>
         <ProcessSection data={processStepsAbout}/>
+        {/* <CoreValues /> */}
+        {/* <TeamSection /> */}
       </section>
    </>
   )

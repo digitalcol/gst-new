@@ -11,6 +11,71 @@ import {
 } from "react-icons/fi";
 import { IoLogoWhatsapp } from "react-icons/io";
 
+// const navItems = [
+//   {
+//     name: "Solutions",
+//     type: "mega",
+//     columns: [
+//       {
+//         title: "AI DRIVEN PROCESSING",
+//         image: "/images/home-col-1.png",
+//         links: [
+//           { label: "AI Data Extraction", href: "/services/ai-data-extraction" },
+//           {
+//             label: "AI Assisted Data Processing",
+//             href: "/services/ai-assisted-data-processing",
+//           },
+//           {
+//             label: "AI & ML Optimization",
+//             href: "/services/ai-ml-optimization",
+//           },
+//         ],
+//       },
+//       {
+//         title: "DATA SERVICES",
+//         image: "/images/home-col-2.png",
+//         links: [
+//           { label: "Data Entry", href: "/services/data-entry" },
+//           { label: "Data Processing", href: "/services/data-processing" },
+//           { label: "Data Mining", href: "/services/data-mining" },
+//         ],
+//       },
+//       {
+//         title: "CUSTOMER EXPERIENCES",
+//         image: "/images/home-col-3.png",
+//         links: [
+//           {
+//             label: "Back Office Support",
+//             href: "/services/back-office-support",
+//           },
+//           { label: "Service Desk & Chat", href: "/services/service-desk-chat" },
+//           { label: "Content Moderation", href: "/services/content-moderation" },
+//         ],
+//       },
+//     ],
+//   },
+//   // {
+//   //   name: "Resources",
+//   //   type: "list",
+//   //   links: [
+//   //     { label: "Case Studies", href: "/cases" },
+//   //     { label: "Business Startup Support", href: "/startup-support" },
+//   //     { label: "Blog", href: "/blog" },
+//   //   ],
+//   // },
+//   {
+//     name: "About",
+//     type: "list",
+//     links: [
+//       { label: "About", href: "/about" },
+//       { label: "Pricing", href: "/pricing" },
+
+//       { label: "FAQ", href: "/faq" },
+//     ],
+//   },
+//   // { name: "Success Stories", type: "link", href: "/success-stories" },
+// ];
+
 export default function Navbar() {
   const [open, setOpen] = useState(null);
   const [hovered, setHovered] = useState(false);
@@ -29,15 +94,94 @@ export default function Navbar() {
               className="w-[100px] h-auto"
             />
           </Link>
-          <Link href="/aboutUs">About Us</Link>
-          <Link href="/jobs">Careers</Link>
+          <Link href="/aboutUs">
+          About Us
+          </Link>
+            <Link href="/jobs">
+          Careers
+          </Link>
+
+          {/* Desktop Nav */}
+          {/* <nav className="hidden md:flex items-center gap-10 text-sm font-medium text-gray-900 relative">
+            {navItems.map((item) => (
+              <div
+                key={item.name}
+                className="relative group"
+                onMouseEnter={() => setOpen(item.name)}
+                onMouseLeave={() => setOpen(null)}
+              >
+                <Link href={item.href || "#"} className="relative">
+                  {item.name}
+                  <motion.span className="absolute -bottom-1 left-0 h-[2px] w-full bg-[#460021] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300" />
+                </Link>
+
+              
+                <AnimatePresence>
+                  {open === item.name && item.type !== "link" && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 10 }}
+                      transition={{ duration: 0.2 }}
+                      className="absolute top-full left-0 mt-2 bg-white rounded-2xl shadow-lg z-50"
+                    >
+                      {item.type === "mega" ? (
+                        <div className="grid grid-cols-3 gap-8 p-8 w-[60rem]">
+                          {item.columns.map((col) => (
+                            <div
+                              key={col.title}
+                              className="border-r last:border-none pr-6"
+                            >
+                              <div className="text-xs font-semibold uppercase mb-4">
+                                {col.title}
+                              </div>
+                              <img
+                                src={col.image}
+                                alt={col.title}
+                                className="h-24 object-contain mb-4"
+                              />
+                              <ul className="space-y-2">
+                                {col.links.map((link) => (
+                                  <li key={link.href}>
+                                    <Link
+                                      href={link.href}
+                                      className="text-sm hover:text-lime-600 transition"
+                                    >
+                                      {link.label}
+                                    </Link>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <ul className="p-6 w-64 space-y-3">
+                          {item.links.map((link) => (
+                            <li key={link.href}>
+                              <Link
+                                href={link.href}
+                                className="text-sm hover:text-lime-600 transition"
+                              >
+                                {link.label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            ))}
+          </nav> */}
         </div>
 
         {/* Right: CTA */}
         <div className="flex items-center gap-6">
           <button
             onClick={() => {
-              const phone = "919980511980";
+              const phone = "919945933333";
               const text = encodeURIComponent(
                 "Hello UNIGST,\n\n" +
                   "I’d like to know more about your compliance services.\n\n" +
@@ -55,13 +199,13 @@ export default function Navbar() {
               WhatsApp
             </span>
             <span className="absolute hidden w-full sm:inline opacity-0 transition-opacity sm:group-hover:opacity-100">
-              +91 99805 11980
+              +919945933333
             </span>
           </button>
           {/* Call link with hover animation */}
 
           <motion.a
-            href="tel:+919980511980"
+            href="tel:+919945933333"
             onHoverStart={() => setHovered(true)}
             onHoverEnd={() => setHovered(false)}
             className="relative hidden md:flex items-center rounded-full overflow-hidden px-4 py-2 cursor-pointer"
@@ -80,7 +224,7 @@ export default function Navbar() {
                 exit={{ opacity: 0, x: -20 }}
                 transition={{ duration: 0.3 }}
               >
-                {hovered ? "+919980511980" : "Give us a Call"}
+                {hovered ? "+919945933333" : "Give us a Call"}
               </motion.span>
               <motion.span
                 className="flex items-center justify-center w-6 h-6 rounded-full text-white"
@@ -147,14 +291,14 @@ export default function Navbar() {
                 Email Us <FiArrowRight />
               </Link>
               <a
-                href="tel:+919980511980"
+                href="tel:+919945933333"
                 className="bg-lime-400 text-[#4a004a] px-6 py-2 rounded-xl font-medium flex items-center gap-2"
               >
                 Call Us <FiArrowRight />
               </a>
               <button
                 onClick={() => {
-                  const phone = "919980511980";
+                  const phone = "919945933333";
                   const text = encodeURIComponent(
                     "Hello UNIGST,\n\n" +
                       "I’d like to know more about your compliance services.\n\n" +
@@ -171,8 +315,76 @@ export default function Navbar() {
                 <span className=" transition-opacity sm:group-hover:opacity-0">
                   WhatsApp
                 </span>
+                {/* <span className="absolute hidden sm:inline opacity-0 transition-opacity sm:group-hover:opacity-100">
+                  +91 99805 11980
+                </span> */}
               </button>
             </div>
+
+            {/* Accordion Nav */}
+            {/* <div className="flex-1 overflow-y-auto px-6 space-y-6">
+              {navItems.map((item) =>
+                item.type === "mega" || item.type === "list" ? (
+                  <div
+                    key={item.name}
+                    className="border-t border-orange-500 pt-4"
+                  >
+                    <button
+                      className="flex items-center justify-between w-full text-lg font-medium"
+                      onClick={() =>
+                        setOpenAccordion(
+                          openAccordion === item.name ? null : item.name
+                        )
+                      }
+                    >
+                      {item.name}
+                      {openAccordion === item.name ? (
+                        <FiChevronUp />
+                      ) : (
+                        <FiChevronDown />
+                      )}
+                    </button>
+                    <AnimatePresence>
+                      {openAccordion === item.name && (
+                        <motion.ul
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.3 }}
+                          className="mt-2 pl-4 space-y-2"
+                        >
+                          {(item.type === "mega"
+                            ? item.columns.flatMap((c) => c.links)
+                            : item.links
+                          ).map((link) => (
+                            <li key={link.href}>
+                              <Link
+                                href={link.href}
+                                className="block text-base text-white"
+                              >
+                                {link.label}
+                              </Link>
+                            </li>
+                          ))}
+                        </motion.ul>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                ) : (
+                  <div
+                    key={item.name}
+                    className="border-t border-orange-500 pt-4"
+                  >
+                    <Link
+                      href={item.href}
+                      className="text-lg font-medium block"
+                    >
+                      {item.name}
+                    </Link>
+                  </div>
+                )
+              )}
+            </div> */}
           </motion.div>
         )}
       </AnimatePresence>

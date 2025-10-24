@@ -2,7 +2,9 @@
 import React from "react";
 import Link from "next/link";
 
-const ProcessSection = ({ data }) => {
+
+
+const ProcessSection = ({data}) => {
   return (
     <section className="relative flex flex-col items-center max-w-[90rem] mx-auto px-4 sm:-mt-12">
       {/* Heading */}
@@ -39,6 +41,28 @@ const ProcessSection = ({ data }) => {
           </div>
         ))}
       </div>
+
+      {/* Button */}
+      {/* <a
+        href="/get-started/"
+        className="inline-flex items-center gap-3 h-12 px-6 mt-8 rounded-2xl font-mono text-sm md:text-base bg-white text-black hover:bg-[#c7e410] transition"
+      >
+        Build your team now
+        <span className="flex items-center justify-center h-8 w-8 rounded-full bg-[#c7e410] hover:bg-[#460021] text-black">
+          <svg
+            viewBox="0 0 12 10"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            className="w-4 h-3"
+          >
+            <path
+              d="M6.55 0.83L10.25 5.22M10.25 5.22L6.55 9.29M10.25 5.22H0.19"
+              strokeWidth="2"
+              stroke="currentColor"
+            />
+          </svg>
+        </span>
+      </a> */}
     </section>
   );
 };

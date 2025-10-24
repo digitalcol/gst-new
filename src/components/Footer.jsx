@@ -34,7 +34,7 @@ const Footer = () => {
               Get Started <FiArrowRight size={16} />
             </Link>
             <motion.a
-              href="tel:+919980511980"
+              href="tel:+919945933333"
               onHoverStart={() => setHovered(true)}
               onHoverEnd={() => setHovered(false)}
               className="relative md:flex items-center rounded-full overflow-hidden px-4 py-2 cursor-pointer"
@@ -57,7 +57,7 @@ const Footer = () => {
                   exit={{ opacity: 0, x: -20 }}
                   transition={{ duration: 0.3 }}
                 >
-                  {hovered ? "+919980511980" : "Give us a Call"}
+                  {hovered ? "+919945933333" : "Give us a Call"}
                 </motion.span>
                 <motion.span
                   className="flex items-center justify-center w-6 h-6 rounded-full text-white"
@@ -81,6 +81,30 @@ const Footer = () => {
         </div>
       </div>
 
+      {/* Middle Section (Links + Contact) */}
+      {/* <div className="max-w-[90rem] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-12 border-t border-orange-500">
+        <div>
+          <h4 className="uppercase text-purple text-sm">Get In Touch</h4>
+          <ul className="mt-4 space-y-2 text-sm text-gray-300">
+            <li>
+              Headquarters - USA <br />
+              <a
+                href="https://goo.gl/maps/example"
+                target="_blank"
+                rel="noreferrer"
+              >
+                1300 SW 6th Ave, Portland OR 97201
+              </a>
+            </li>
+            <li>
+              <a href="tel:+91 99805 11980">+91 99805 11980</a>
+            </li>
+            <li>
+              <a href="mailto:hello@unigst.com">hello@unigst.com</a>
+            </li>
+          </ul>
+        </div>
+      </div> */}
       <div className="max-w-[90rem] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-12 border-t border-orange-500">
         {/* Social Section */}
         <div>
@@ -94,7 +118,22 @@ const Footer = () => {
             >
               <FaLinkedinIn size={18} />
             </a>
-
+            {/* <a
+              href="https://www.facebook.com/unigst"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[rgb(209,244,112)] transition"
+            >
+              <FaFacebookF size={18} />
+            </a>
+            <a
+              href="https://twitter.com/unigst"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[rgb(209,244,112)] transition"
+            >
+              <FaTwitter size={18} />
+            </a> */}
             <a
               href="https://www.instagram.com/unigstindia"
               target="_blank"
@@ -103,6 +142,14 @@ const Footer = () => {
             >
               <FaInstagram size={18} />
             </a>
+            {/* <a
+              href="https://www.youtube.com/@unigst"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[rgb(209,244,112)] transition"
+            >
+              <FaYoutube size={18} />
+            </a> */}
           </div>
         </div>
 
@@ -112,12 +159,16 @@ const Footer = () => {
           <ul className="mt-4 space-y-2 text-sm text-gray-300">
             <li>
               Headquarters - India <br />
-              <a href="" target="_blank" rel="noreferrer">
+              <a
+                href=""
+                target="_blank"
+                rel="noreferrer"
+              >
                 62/63 Church Street, Karnataka, 560001
               </a>
             </li>
             <li>
-              <a href="tel:+919980511980">+91 99805 11980</a>
+              <a href="tel:+919980511980">+919945933333</a>
             </li>
             <li>
               <a href="mailto:hello@unigst.com">hello@unigst.com</a>
@@ -128,12 +179,7 @@ const Footer = () => {
 
       {/* Bottom Section */}
       <div className="max-w-[90rem] mx-auto px-6 py-8 border-t border-orange-500 flex flex-col md:flex-row items-center justify-between text-sm text-gray-400">
-        <p>© 2023 | All Rights Reserved</p>
-        <div className="flex gap-4 mt-4 md:mt-0">
-          <Link href="/sample-page">Login</Link>
-          <Link href="/privacy-policy">Privacy Policy</Link>
-          <Link href="/disclaimer">Disclaimer</Link>
-        </div>
+        <p>© 2025 | All Rights Reserved</p>
       </div>
     </footer>
   );
